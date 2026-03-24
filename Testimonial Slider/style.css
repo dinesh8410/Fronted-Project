@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+    height: 100vh;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -50px;
+}
+
+.testimonial-container{
+   width: 500px;
+   height: 100px;
+   background-color: slateblue;
+   border-radius: 10px;
+   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+   padding: 70px 20px;
+   margin: 5px;
+   min-width: 400px;
+   text-align: center;
+   color: white;
+   position: relative;
+}
+
+.user-name{
+    font-size: 13px;
+    font-weight: 100;
+}

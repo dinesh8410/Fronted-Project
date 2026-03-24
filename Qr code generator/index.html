@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Qrious QR library (lightweight) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+</head>
+
+<body>
+    <main class="card">
+        <h1>QR Code Generator</h1>
+
+        <label class="label">
+            Text or URL
+            <textarea id="textInput" placeholder="Enter text or URL" rows="3"></textarea>
+        </label>
+
+        <div class="controls">
+            <label>
+                Size: <span id="sizeValue">256</span> px
+                <input type="range" id="size" min="64" max="1024" value="256" />
+            </label>
+
+            <label>
+                Foreground
+                <input type="color" id="fgColor" value="#000000" />
+            </label>
+
+            <label>
+                Background
+                <input type="color" id="bgColor" value="#ffffff" />
+            </label>
+        </div>
+
+        <div class="actions">
+            <button id="generateBtn">Generate</button>
+            <button id="downloadBtn" disabled>Download PNG</button>
+            <button id="clearBtn" class="secondary">Clear</button>
+        </div>
+
+        <div class="preview">
+            <canvas id="qr"></canvas>
+        </div>
+
+        <p class="note">Tip: paste a URL, press Generate, then Download to save the PNG.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

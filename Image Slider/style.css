@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(to right,lightcoral,lightblue);
+    
+}
+.slider-container {
+    width: 500px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    position: relative;
+    border: 2px solid black;
+}
+
+.image-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    
+}
+.btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    cursor: pointer;
+    opacity: 0.5;
+}
+    
+.btn.Prev{
+    left: 10px;
+}
+.btn.Next{
+    right: 10px;
+}
+
+.btn:hover{
+    opacity: 1;
+}
